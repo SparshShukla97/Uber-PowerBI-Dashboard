@@ -1,6 +1,6 @@
 # Uber Ride Analytics Dashboard
 
-![Overview](Assets/screenshots/overview.png)
+![Overview](Assets/Overview.png)
 
 ## Overview
 
@@ -110,23 +110,23 @@ Key calculations include:
 
 ### Overview Dashboard
 
-![Overview](Assets/screenshots/overview.png)
+![Overview](Assets/Overview.png)
 
 ### Revenue Dashboard
 
-![Revenue](Assets/screenshots/revenue.png)
+![Revenue](Assets/Revenue.png)
 
 ### Customer Dashboard
 
-![Customer](Assets/screenshots/customer.png)
+![Customer](Assets/Customer.png)
 
 ### Vehicle Dashboard
 
-![Vehicle](Assets/screenshots/vehicle.png)
+![Vehicle](Assets/Vehicle.png)
 
 ### Location Dashboard
 
-![Location](Assets/screenshots/location.png)
+![Location](Assets/Location.png)
 
 ---
 
